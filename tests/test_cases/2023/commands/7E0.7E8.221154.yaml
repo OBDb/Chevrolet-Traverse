@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.221154
 test_cases:
 - expected_values:
-    TRAVERSE_EOT_CALC: 18
-  response: 7E8046211543A
+    TRAVERSE_EOT_CALC: 11
+  response: '7E80462115433'
 - expected_values:
     TRAVERSE_EOT_CALC: 102
   response: 7E8046211548E
