@@ -1,0 +1,8 @@
+command_id: 7E2.7EA.221141
+test_cases:
+- expected_values:
+    TRAVERSE_IGN_V_V2: 11.7
+  response: 7EA0462114175
+- expected_values:
+    TRAVERSE_IGN_V_V2: 14.6
+  response: 7EA0462114192

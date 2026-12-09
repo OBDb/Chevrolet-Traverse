@@ -1,0 +1,8 @@
+command_id: 7E2.7EA.2219A1
+test_cases:
+- expected_values:
+    TRAVERSE_GEAR_RAT_V2: 0
+  response: 7EA046219A100
+- expected_values:
+    TRAVERSE_GEAR_RAT_V2: 255
+  response: 7EA046219A1FF

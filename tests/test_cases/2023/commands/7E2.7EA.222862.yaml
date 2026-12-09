@@ -1,0 +1,29 @@
+command_id: 7E2.7EA.222862
+test_cases:
+- expected_values:
+    TRAVERSE_TRANS_P: 8064
+  response: 7EA056228621F80
+- expected_values:
+    TRAVERSE_TRANS_P: 10034
+  response: 7EA056228622732
+- expected_values:
+    TRAVERSE_TRANS_P: 10068
+  response: 7EA056228622754
+- expected_values:
+    TRAVERSE_TRANS_P: 10072
+  response: 7EA056228622758
+- expected_values:
+    TRAVERSE_TRANS_P: 10075
+  response: 7EA05622862275B
+- expected_values:
+    TRAVERSE_TRANS_P: 10344
+  response: 7EA056228622868
+- expected_values:
+    TRAVERSE_TRANS_P: 12643
+  response: 7EA056228623163
+- expected_values:
+    TRAVERSE_TRANS_P: 16974
+  response: 7EA05622862424E
+- expected_values:
+    TRAVERSE_TRANS_P: 20302
+  response: 7EA056228624F4E

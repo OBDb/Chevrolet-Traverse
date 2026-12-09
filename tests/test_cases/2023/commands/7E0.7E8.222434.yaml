@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.222434
+test_cases:
+- expected_values:
+    TRAVERSE_ECM_AXLE_TQ_DRIVER_REQ: -229
+  response: '7E8056224345721'
+- expected_values:
+    TRAVERSE_ECM_AXLE_TQ_DRIVER_REQ: -10
+  response: 7E80562243457FC
+- expected_values:
+    TRAVERSE_ECM_AXLE_TQ_DRIVER_REQ: 252
+  response: '7E8056224345902'
+- expected_values:
+    TRAVERSE_ECM_AXLE_TQ_DRIVER_REQ: 1370
+  response: 7E8056224345D60

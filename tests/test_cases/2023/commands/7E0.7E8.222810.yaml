@@ -1,0 +1,29 @@
+command_id: 7E0.7E8.222810
+test_cases:
+- expected_values:
+    TRAVERSE_THROTTLE_POS_CALC_V2: 0
+  response: '7E80462281000'
+- expected_values:
+    TRAVERSE_THROTTLE_POS_CALC_V2: 4.70588
+  response: 7E8046228100C
+- expected_values:
+    TRAVERSE_THROTTLE_POS_CALC_V2: 8.23529
+  response: '7E80462281015'
+- expected_values:
+    TRAVERSE_THROTTLE_POS_CALC_V2: 12.94118
+  response: '7E80462281021'
+- expected_values:
+    TRAVERSE_THROTTLE_POS_CALC_V2: 14.11765
+  response: '7E80462281024'
+- expected_values:
+    TRAVERSE_THROTTLE_POS_CALC_V2: 14.90196
+  response: '7E80462281026'
+- expected_values:
+    TRAVERSE_THROTTLE_POS_CALC_V2: 19.60784
+  response: '7E80462281032'
+- expected_values:
+    TRAVERSE_THROTTLE_POS_CALC_V2: 20.39216
+  response: '7E80462281034'
+- expected_values:
+    TRAVERSE_THROTTLE_POS_CALC_V2: 34.5098
+  response: '7E80462281058'
