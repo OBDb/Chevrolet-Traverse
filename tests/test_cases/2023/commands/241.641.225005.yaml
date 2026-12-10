@@ -7,8 +7,8 @@ test_cases:
     TRAVERSE_TP_FL: 225.5
   response: '641056250050E18'
 - expected_values:
-    TRAVERSE_TP_FL: 239.25
-  response: 641056250050EF4
+    TRAVERSE_TP_FL: 255.75
+  response: 641056250050FFC
 - expected_values:
-    TRAVERSE_TP_FL: 242
-  response: 641056250050F20
+    TRAVERSE_TP_FL: 258.5
+  response: '641056250051028'

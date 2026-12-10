@@ -10,5 +10,5 @@ test_cases:
     TRAVERSE_TP_RR: 255.75
   response: 641056250070FFC
 - expected_values:
-    TRAVERSE_TP_RR: 264
-  response: '641056250071080'
+    TRAVERSE_TP_RR: 258.5
+  response: '641056250071028'
