@@ -4,11 +4,8 @@ test_cases:
     TRAVERSE_TP_RL: 220
   response: 641056250080DC0
 - expected_values:
-    TRAVERSE_TP_RL: 225.5
-  response: '641056250080E18'
-- expected_values:
     TRAVERSE_TP_RL: 255.75
   response: 641056250080FFC
 - expected_values:
-    TRAVERSE_TP_RL: 258.5
-  response: '641056250081028'
+    TRAVERSE_TP_RL: 272.25
+  response: '641056250081104'
