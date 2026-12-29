@@ -9,3 +9,8 @@ test_cases:
 - expected_values:
     TRAVERSE_CURRENT_GEAR_VAR_2: 9
   response: 7EA0462199A09
+- expected_values:
+    TRAVERSE_CURRENT_GEAR_VAR_2: 8
+  response: |-
+    SEARCHING...
+    7EA0462199A08
