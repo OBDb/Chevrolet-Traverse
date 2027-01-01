@@ -6,3 +6,8 @@ test_cases:
 - expected_values:
     TRAVERSE_ATF_T: 102
   response: 7EA046219408E
+- expected_values:
+    TRAVERSE_ATF_T: 52
+  response: |-
+    SEARCHING...
+    7EA046219405C
