@@ -11,3 +11,8 @@ test_cases:
   response: |-
     SEARCHING...
     7EA04621B3007
+- expected_values:
+    TRAVERSE_CURRENT_GEAR: 6
+  response: |-
+    SEARCHING...
+    7EA04621B3009
