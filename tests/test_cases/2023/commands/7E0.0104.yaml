@@ -11,3 +11,8 @@ test_cases:
   response: |-
     SEARCHING...
     7E80341043C
+- expected_values:
+    LOAD_PCT: 25.09804
+  response: |-
+    SEARCHING...
+    7E803410440
